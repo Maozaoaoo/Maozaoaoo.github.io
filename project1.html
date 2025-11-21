@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title> Single Robot Exploration – Hao Liu</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      background: #fafafa;
+      color: #333;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    a.back {
+      display: inline-block;
+      margin-bottom: 20px;
+      color: #1a73e8;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    h1 {
+      font-size: 34px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #1a73e8;
+      margin-top: 30px;
+    }
+
+    .section {
+      margin: 28px 0;
+    }
+
+    .media {
+      width: 100%;
+      border-radius: 12px;
+      margin: 20px 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    /* Updated CSS for video display */
+    .video-gallery {
+    display: flex; /* Use Flexbox to manage internal spacing */
+    flex-direction: column; 
+    gap: 30px; /* Space between the two video blocks */
+    }
+
+    .video-block {
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .video-block h3 {
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #333;
+    }
+
+    .project-video {
+    width: 100%;
+    height: auto;
+    /* 限制视频最大高度，特别适用于竖屏视频，防止其过长 */
+    max-height: 500px; 
+    display: block;
+    border-radius: 4px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <a class="back" href="index.html">← Back to Home</a>
+
+    <h1>Single Robot Semantic Exploration and Dense Mapping (CERLAB, Carnegie Mellon University) </h1>
+
+    <!-- Replace this with actual video if you want -->
+    <!-- <video class="media" controls>
+      <source src="video/tunnel_demo.mp4" type="video/mp4">
+      Your browser does not support HTML video.
+    </video> -->
+
+    <div class="section">
+      <h2>Description</h2>
+      <p>
+        This project presents a complete system for the autonomous semantic exploration and dense mapping of complex, unknown environments using a ground robot equipped with a panoramic LiDAR-camera system. The key innovations include a hierarchical planner that manages geometric and semantic viewpoints separately , a novel Safe Aggressive Exploration State Machine for efficient, resilient operation in cluttered spaces , and a modular mapping component that achieves accurate dense semantic object mapping. The system was validated in real-world industrial environments.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Role and Contribution</h2>
+      <ul>
+        <li>Developed Probabilistic Roadmap (PRM) planners, integrating the A* search algorithm to efficiently find collision-free paths on the generated roadmaps. </li>
+        <li>Created a scalable working environment using Docker and other containerization techniques, ensuring the system is deployable and functional across different operating systems and hardware devices.</li>
+        <li>Utilized 3D printing technology to design and fabricate necessary robot brackets and mounting platforms for sensor and hardware integration.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+    <h2>Demo Video</h2>
+    
+    <div class="video-gallery">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/KtHMXgOkOAk?si=PZg4Ca5rOeS2-K8M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </video>
+
+    </div>
+    </div>
+
+    <div class="section">
+      <h2>Tech Stack</h2>
+
+      <h3>Hardware</h3>
+      <ul>
+        <li><strong>LiDAR:</strong> For precise distance measurements and obstacle detection.</li>
+        <li><strong>Intel RealSense D435i:</strong> Provides RGB-D information.</li>
+        <li><strong>Communication:</strong> Wi-Fi + telemetry modules.</li>
+        <li><strong>3D Printer:</strong> For necessary parts printing</li>
+        <li><strong>SolidWorks:</strong> Design and modify necessary parts</li>
+      </ul>
+
+      <h3>Software</h3>
+      <ul>
+        <li><strong>OS:</strong> Ubuntu 20.04 LTS</li>
+        <li><strong>Localization:</strong> FAST-LIO2</li>
+        <li><strong>Languages:</strong> C++</li>
+        <li><strong>Middleware:</strong> ROS Noetic</li>
+        <li><strong>Path Search:</strong> PRM + AStar</li>
+      </ul>
+    </div>
+
+  </div>
+</body>
+</html>

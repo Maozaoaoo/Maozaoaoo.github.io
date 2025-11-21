@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title> LazyPRM & PRM Path Planning – Hao Liu</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      background: #fafafa;
+      color: #333;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    a.back {
+      display: inline-block;
+      margin-bottom: 20px;
+      color: #1a73e8;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    h1 {
+      font-size: 34px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #1a73e8;
+      margin-top: 30px;
+    }
+
+    .section {
+      margin: 28px 0;
+    }
+
+    .media {
+      width: 100%;
+      border-radius: 12px;
+      margin: 20px 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    /* Updated CSS for video display */
+    .video-gallery {
+    display: flex; /* Use Flexbox to manage internal spacing */
+    flex-direction: column; 
+    gap: 30px; /* Space between the two video blocks */
+    }
+
+    .video-block {
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .video-block h3 {
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #333;
+    }
+
+    .project-video {
+    width: 100%;
+    height: auto;
+    /* 限制视频最大高度，特别适用于竖屏视频，防止其过长 */
+    max-height: 500px; 
+    display: block;
+    border-radius: 4px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <a class="back" href="index.html">← Back to Home</a>
+
+    <h1>LazyPRM and PRM for UGV Path Planning (Course 16-350, Carnegie Mellon University) </h1>
+
+    <!-- Replace this with actual video if you want -->
+    <!-- <video class="media" controls>
+      <source src="video/tunnel_demo.mp4" type="video/mp4">
+      Your browser does not support HTML video.
+    </video> -->
+
+    <div class="section">
+      <h2>Description</h2>
+      <p>
+        This project focuses on autonomous navigation for Unmanned Ground Vehicles (UGVs) in complex environments. It implements and evaluates two sampling-based path planning algorithms: **Probabilistic Roadmap (PRM)** and **Lazy Probabilistic Roadmap (Lazy PRM)**, within ROS Noetic and Gazebo. Lazy PRM defers costly collision checking until the path search stage, leading to significantly faster planning time compared to PRM, while maintaining similar path quality, which makes it highly suitable for scenarios requiring quick re-planning.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Role and Contribution</h2>
+      <ul>
+        <li>Developed Probabilistic Roadmap (PRM) and LazyPRM planners, integrating the A* search algorithm to efficiently find collision-free paths on the generated roadmaps. </li>
+        <li>Create a random Gazebo simulation environment for Path Search testing</li>
+      </ul>
+    </div>
+
+    <div class="section">
+    <h2>Demo Video</h2>
+    
+    <div class="video-gallery">
+        <video class="project-video" controls>
+        <source src="img/PRMResult.mp4" type="video/mp4">
+        Your browser does not support HTML video.
+        </video>
+
+    </div>
+    </div>
+
+    <div class="section">
+      <h2>Tech Stack</h2>
+
+      <h3>Software</h3>
+      <ul>
+        <li><strong>OS:</strong> Ubuntu 20.04 LTS</li>
+        <li><strong>Languages:</strong> C++</li>
+        <li><strong>Middleware:</strong> ROS Noetic</li>
+        <li><strong>Simulation:</strong> Gazebo</li>
+        <li><strong>Path Search:</strong> PRM + AStar</li>
+      </ul>
+    </div>
+
+  </div>
+</body>
+</html>

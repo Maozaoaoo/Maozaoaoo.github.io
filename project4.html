@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LQR Control for Bipedal Wheel Robot – Hao Liu</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      background: #fafafa;
+      color: #333;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    a.back {
+      display: inline-block;
+      margin-bottom: 20px;
+      color: #1a73e8;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    h1 {
+      font-size: 34px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #1a73e8;
+      margin-top: 30px;
+    }
+
+    .section {
+      margin: 28px 0;
+    }
+
+    .media {
+      width: 100%;
+      border-radius: 12px;
+      margin: 20px 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    /* Updated CSS for video display */
+    .video-gallery {
+    display: flex; /* Use Flexbox to manage internal spacing */
+    flex-direction: column; 
+    gap: 30px; /* Space between the two video blocks */
+    }
+
+    .video-block {
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .video-block h3 {
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #333;
+    }
+
+    .project-video {
+    width: 100%;
+    height: auto;
+    /* 限制视频最大高度，特别适用于竖屏视频，防止其过长 */
+    max-height: 500px; 
+    display: block;
+    border-radius: 4px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <a class="back" href="index.html">← Back to Home</a>
+
+    <h1>LQR-Based Balance Control for a Bipedal Wheel Robot (Course 16-745, Carnegie Mellon University) </h1>
+
+    <!-- Replace this with actual video if you want -->
+    <!-- <video class="media" controls>
+      <source src="video/tunnel_demo.mp4" type="video/mp4">
+      Your browser does not support HTML video.
+    </video> -->
+
+    <div class="section">
+      <h2>Description</h2>
+      <p>
+        This project developed a **Linear Quadratic Regulator (LQR)-based control framework** integrated with **Virtual Model Control (VMC)** for a bipedal robot equipped with a five-bar leg linkage. The goal was to maintain robust and stable balance control for this hybrid robot, which combines the efficiency of wheels with the adaptability of legs. Our methodology involved deriving a simplified planar **dynamic model** suitable for state-space control, designing an **adaptive LQR controller** with gain scheduling based on leg geometry, and implementing VMC to intuitively map desired task-space forces to joint torques.
+    
+    
+    <!-- <div class="section">
+      <h2>Role and Contribution</h2>
+      <ul>
+        <li>Developed Probabilistic Roadmap (PRM) planners, integrating the A* search algorithm to efficiently find collision-free paths on the generated roadmaps. </li>
+        <li>Created a scalable working environment using Docker and other containerization techniques, ensuring the system is deployable and functional across different operating systems and hardware devices.</li>
+        <li>Utilized 3D printing technology to design and fabricate necessary robot brackets and mounting platforms for sensor and hardware integration.</li>
+      </ul>
+    </div> -->
+
+    <!-- <div class="section">
+    <h2>Demo Video</h2>
+    
+    <div class="video-gallery">
+        <video class="project-video" controls>
+        <source src="img/318_final_construction_site.mp4" type="video/mp4">
+        Your browser does not support HTML video.
+        </video>
+
+    </div>
+    </div> -->
+
+    <div class="section">
+        <h2>Tech Stack & Tools</h2>
+
+        <h3>Control & Analysis</h3>
+        <ul>
+            <li>**Main Platform:** MATLAB (used for controller design, LQR computation, and simulation)</li>
+            <li>**Control Framework:** Linear Quadratic Regulator (LQR) and Virtual Model Control (VMC).</li>
+            <li>**Dynamic Analysis:** Formulation of system dynamics using **Newton-Euler equations** and **State-Space Transformation** (for linearization).</li>
+        </ul>
+
+        <h3>Modeling & Environment</h3>
+        <ul>
+            <li>**Simulation Environment:** MATLAB (where primary controller validation was performed).</li>
+        </ul>
+    </div>
+
+  </div>
+</body>
+</html>

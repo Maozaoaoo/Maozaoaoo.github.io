@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title> RoboMaster NA – Hao Liu</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      background: #fafafa;
+      color: #333;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    a.back {
+      display: inline-block;
+      margin-bottom: 20px;
+      color: #1a73e8;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    h1 {
+      font-size: 34px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #1a73e8;
+      margin-top: 30px;
+    }
+
+    .section {
+      margin: 28px 0;
+    }
+
+    .media {
+      width: 100%;
+      border-radius: 12px;
+      margin: 20px 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    /* Updated CSS for video display */
+    .video-gallery {
+    display: flex; /* Use Flexbox to manage internal spacing */
+    flex-direction: column; 
+    gap: 30px; /* Space between the two video blocks */
+    }
+
+    .video-block {
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .video-block h3 {
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #333;
+    }
+
+    .project-video {
+    width: 100%;
+    height: auto;
+    /* 限制视频最大高度，特别适用于竖屏视频，防止其过长 */
+    max-height: 500px; 
+    display: block;
+    border-radius: 4px;
+    }
+
+    .image-grid {
+        display: grid;
+        /* 在宽屏上显示 2 列，每列最小 300px 宽 */
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+        gap: 20px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    /* 新增的图片容器，确保所有卡片尺寸一致 */
+    .image-card {
+        /* 假设您希望图片显示为正方形，尺寸为 300px x 300px */
+        width: 100%;
+        height: 300px; /* **固定高度** */
+        overflow: hidden; /* 隐藏超出容器的部分 */
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* 图片本身，用于填充容器 */
+    .robot-image {
+        width: 100%;
+        height: 100%;
+        /* 关键：确保图片完全覆盖容器，超出部分裁剪掉，保持原比例不拉伸 */
+        object-fit: cover; 
+        display: block;
+        /* 移除图片本身的圆角和阴影，由 .image-card 容器处理 */
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <a class="back" href="index.html">← Back to Home</a>
+
+    <h1>RoboMaster NA Computation (RoboX, Pennsylvania State University) </h1>
+
+    <!-- Replace this with actual video if you want -->
+    <!-- <video class="media" controls>
+      <source src="video/tunnel_demo.mp4" type="video/mp4">
+      Your browser does not support HTML video.
+    </video> -->
+
+    <div class="section">
+      <h2>Description</h2>
+      <p>
+        The RoboMaster project involved the comprehensive, multi-year design and fabrication of an Unmanned Ground Vehicle (UGV) for the annual DJI RoboMaster Robotics Competition. The primary challenge was engineering robust, highly maneuverable, and reliable robotic systems capable of performing complex tasks—such as obstacle traversal, high-speed movement, and precision firing—in a dynamic arena. My focus was on translating complex performance requirements into practical, competition-ready mechanical hardware and improving sub-systems for optimal match performance.
+      </p>
+      <p>https://www.robomaster.com/en-US</p>
+    </div>
+
+    <div class="section">
+      <h2>Role and Contribution</h2>
+      <ul>
+        <li>Led a team of 10 mechanical engineering students through the entire robot design and iteration cycle, from concept and SolidWorks modeling to fabrication and testing. </li>
+        <li>Design and refined using SolidWorks three robots with Mecanum Wheel and Omni direction Wheel chassis.</li>
+        <li>Managed the selection, procurement, and precise assembly of all mechanical components, utilizing techniques such as CNC machining and 3D printing to fabricate custom parts for rapid iteration.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+    <h2>Computation Video</h2>
+    
+    <div class="video-gallery">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/Bvg9Fsul-D4?si=oFdO1QkwXqBRDIjl&amp;start=10125" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </video>
+
+    </div>
+    </div>
+
+
+    <div class="section">
+        <h2>Robot Pictures</h2>
+        <div class="image-grid">
+            <img src="img/robot1.jpg" alt="RoboMaster Standard Robot during competition" class="robot-image">
+            <img src="img/robot2.jpg" alt="Detailed view of the Mecanum-Wheel Chassis design" class="robot-image">
+        </div>
+    </div>
+
+
+    <div class="section">
+        <h2>Tech Stack & Manufacturing</h2>
+
+        <h3>Design & Software</h3>
+        <ul>
+        <li><strong>CAD/Modeling:</strong> SolidWorks (for detailed part and assembly design)</li>
+        <li><strong>Simulation/Analysis:</strong> MATLAB (for kinematic analysis and control simulation)</li>
+        </ul>
+
+        <h3>Manufacturing & Fabrication</h3>
+        <ul>
+        <li><strong>Additive Manufacturing:</strong> 3D Printing (for custom brackets, mounts, and rapid prototyping)</li>
+        <li><strong>Subtractive Manufacturing:</strong> CNC Machining / Lathe Processing (for high-precision custom metal parts)</li>
+        <li><strong>Electronics Integration:</strong> Soldering (for wiring and sensor harness fabrication)</li>
+        </ul>
+    </div>
+
+  </div>
+</body>
+</html>
