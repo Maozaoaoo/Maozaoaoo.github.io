@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>LQR Control for Bipedal Wheel Robot – Hao Liu</title>
+  <title> LQR Control for Bipedal Wheel Robot – Hao Liu</title>
+
   <style>
     body {
       margin: 0;
@@ -82,6 +83,35 @@
     display: block;
     border-radius: 4px;
     }
+
+    .image-grid {
+        display: grid;
+        /* 在宽屏上显示 2 列，每列最小 300px 宽 */
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+        gap: 20px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    /* 新增的图片容器，确保所有卡片尺寸一致 */
+    .image-card {
+        /* 假设您希望图片显示为正方形，尺寸为 300px x 300px */
+        width: 100%;
+        height: 300px; /* **固定高度** */
+        overflow: hidden; /* 隐藏超出容器的部分 */
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* 图片本身，用于填充容器 */
+    .robot-image {
+        width: 100%;
+        height: 100%;
+        /* 关键：确保图片完全覆盖容器，超出部分裁剪掉，保持原比例不拉伸 */
+        object-fit: cover; 
+        display: block;
+        /* 移除图片本身的圆角和阴影，由 .image-card 容器处理 */
+    }
   </style>
 </head>
 
@@ -101,45 +131,53 @@
     <div class="section">
       <h2>Description</h2>
       <p>
-        This project developed a **Linear Quadratic Regulator (LQR)-based control framework** integrated with **Virtual Model Control (VMC)** for a bipedal robot equipped with a five-bar leg linkage. The goal was to maintain robust and stable balance control for this hybrid robot, which combines the efficiency of wheels with the adaptability of legs. Our methodology involved deriving a simplified planar **dynamic model** suitable for state-space control, designing an **adaptive LQR controller** with gain scheduling based on leg geometry, and implementing VMC to intuitively map desired task-space forces to joint torques.
-    
-    
-    <!-- <div class="section">
+        This project developed a Linear Quadratic Regulator (LQR)-based control framework integrated with Virtual Model Control (VMC) for a bipedal robot equipped with a five-bar leg linkage. The goal was to maintain robust and stable balance control for this hybrid robot, which combines the efficiency of wheels with the adaptability of legs. Our methodology involved deriving a simplified planar dynamic model suitable for state-space control, designing an adaptive LQR controller with gain scheduling based on leg geometry, and implementing VMC to intuitively map desired task-space forces to joint torques.
+      </p>
+    </div>
+
+    <div class="section">
       <h2>Role and Contribution</h2>
       <ul>
-        <li>Developed Probabilistic Roadmap (PRM) planners, integrating the A* search algorithm to efficiently find collision-free paths on the generated roadmaps. </li>
-        <li>Created a scalable working environment using Docker and other containerization techniques, ensuring the system is deployable and functional across different operating systems and hardware devices.</li>
-        <li>Utilized 3D printing technology to design and fabricate necessary robot brackets and mounting platforms for sensor and hardware integration.</li>
+        <li>Designed and built both <strong>Gazebo</strong> and <strong>MATLAB</strong> simulation environments for validating the bipedal wheel robot’s dynamic behavior and controller performance.</li>
+        <li>Implemented the <strong>Virtual Model Control (VMC)</strong> framework, mapping desired task-space forces to joint torques for stable balancing and motion generation.</li>
+        <li>Developed the full workflow from dynamic modeling, state-space linearization, LQR gain tuning, to closed-loop simulation and result analysis.</li>
       </ul>
-    </div> -->
-
-    <!-- <div class="section">
-    <h2>Demo Video</h2>
-    
-    <div class="video-gallery">
-        <video class="project-video" controls>
-        <source src="img/318_final_construction_site.mp4" type="video/mp4">
-        Your browser does not support HTML video.
-        </video>
-
     </div>
-    </div> -->
+
+    <div class="section">
+        <h2>Dynamic Pictures</h2>
+        <div class="image-grid">
+            <img src="img/dynamics1.png" alt="Free-Body Diagram of the Bipedal Wheel Robot" class="robot-image">
+            <img src="img/VMC.png" alt="VMC of the Bipedal Wheel Robot" class="robot-image">
+        </div>
+    </div>
+
 
     <div class="section">
         <h2>Tech Stack & Tools</h2>
 
-        <h3>Control & Analysis</h3>
+        <h3>Modeling & Dynamics</h3>
         <ul>
-            <li>**Main Platform:** MATLAB (used for controller design, LQR computation, and simulation)</li>
-            <li>**Control Framework:** Linear Quadratic Regulator (LQR) and Virtual Model Control (VMC).</li>
-            <li>**Dynamic Analysis:** Formulation of system dynamics using **Newton-Euler equations** and **State-Space Transformation** (for linearization).</li>
+            <li><strong>Dynamic Modeling:</strong> Derived planar dynamics of the five-bar leg system using Newton–Euler formulation.</li>
+            <li><strong>State-Space Derivation:</strong> Linearized nonlinear dynamics for LQR control and constructed full state-space models.</li>
+            <li><strong>System Analysis:</strong> Conducted stability analysis, small-angle approximation modeling, and gain-scheduling preparation.</li>
         </ul>
 
-        <h3>Modeling & Environment</h3>
+        <h3>Control & Simulation</h3>
         <ul>
-            <li>**Simulation Environment:** MATLAB (where primary controller validation was performed).</li>
+            <li><strong>Control Framework:</strong> Implemented LQR for wheel balancing and <strong>Virtual Model Control (VMC)</strong> for generating task-space compliant forces.</li>
+            <li><strong>MATLAB Simulation:</strong> Built full MATLAB simulation environment for controller testing and closed-loop validation.</li>
+            <li><strong>Gazebo Simulation:</strong> Designed a Gazebo environment for future integration with ROS-based controllers and real-time visualization.</li>
+        </ul>
+
+        <h3>Software & Tools</h3>
+        <ul>
+            <li><strong>MATLAB:</strong> Used for dynamics derivation, symbolic modeling, LQR tuning, and simulation.</li>
+            <li><strong>Gazebo (ROS Noetic):</strong> Built URDF-based robot model and prepared sensor/actuator interfaces for control testing.</li>
+            <li><strong>URDF & Robot Modeling:</strong> Constructed simplified 2D/3D models for simulation and controller verification.</li>
         </ul>
     </div>
+
 
   </div>
 </body>
